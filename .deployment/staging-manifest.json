@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "approved_commit": "12e4cbf069e72774a643dacaca7bd4816fce3009",
-  "previous_approved_commit": "a386f9776a1a25ad6385cd933831698834aabe79",
+  "approved_commit": "8408ec7f973e5dc60e480f676a9f1e5509c4b231",
+  "previous_approved_commit": "12e4cbf069e72774a643dacaca7bd4816fce3009",
   "repository": "/home/up51j258kry3/cancervax-staging-deploy",
   "target": "/home/up51j258kry3/staging.cancervax.com",
-  "file_count": 507,
+  "file_count": 509,
   "files": [
     {
       "path": "assets/css/homepage-reference.css",
@@ -1045,6 +1045,12 @@
       "git_blob": "fde8860f1483cd7a4cdca35e8798d3ede3a36cec"
     },
     {
+      "path": "assets/images/home-video-thumbnail-2026.jpg",
+      "sha256": "78d87e57a63f65c692185620d0b8ada2adf97a3c318ab390cbaeec20c3f7756b",
+      "previous_sha256": null,
+      "git_blob": "d7a445595e8b1ce20ac47d5c3d928f2d4077286c"
+    },
+    {
       "path": "assets/images/home-video-thumbnail.jpg",
       "sha256": "1075ba0adb1a096bbb1b354bf414d9a2819a81dd2805308901be4c3f40266e89",
       "previous_sha256": "1075ba0adb1a096bbb1b354bf414d9a2819a81dd2805308901be4c3f40266e89",
@@ -1975,6 +1981,12 @@
       "git_blob": "225759dae36cd22ebaf18f56d450cb7c42faa4ed"
     },
     {
+      "path": "assets/images/redesign/videos/aKStMKI2ru8.jpg",
+      "sha256": "78d87e57a63f65c692185620d0b8ada2adf97a3c318ab390cbaeec20c3f7756b",
+      "previous_sha256": null,
+      "git_blob": "d7a445595e8b1ce20ac47d5c3d928f2d4077286c"
+    },
+    {
       "path": "assets/images/redesign/videos/ceo-chats-bg.jpg",
       "sha256": "f6ab4a136556918d9f9cfea91632b3f0c111c46f5194d570811419d939d36d1f",
       "previous_sha256": "f6ab4a136556918d9f9cfea91632b3f0c111c46f5194d570811419d939d36d1f",
@@ -2606,9 +2618,9 @@
     },
     {
       "path": "pages/explainer.php",
-      "sha256": "6a44c0355c24278c05f23738a49deddf1b3ad2874149ff6eee91cfd48ed3a7a0",
+      "sha256": "485d427ba4f32dc03877a08d37efda25349d347a62152c7cffafc8c0fabb56c8",
       "previous_sha256": "6a44c0355c24278c05f23738a49deddf1b3ad2874149ff6eee91cfd48ed3a7a0",
-      "git_blob": "0600bdbc1360d84255e2e56c9a3ab4271311b658"
+      "git_blob": "c2f37fbe4ceb0252c235bb2c0fa9dfcc29cd70cf"
     },
     {
       "path": "pages/explosion-of-attention-as-ceo-explains-the-mission.php",
@@ -2654,9 +2666,9 @@
     },
     {
       "path": "pages/home-aug-28-a.php",
-      "sha256": "ef27578f687827e45d1f28e2abf32dc22b0c6b5819d5bd9ab026f64aec78c3be",
+      "sha256": "5687ed4b6ed0b06c0fa7f12d454761b9bf5dd61de0c8981e747ea99d0a27a7bf",
       "previous_sha256": "ef27578f687827e45d1f28e2abf32dc22b0c6b5819d5bd9ab026f64aec78c3be",
-      "git_blob": "2743d54c4bbdae2016c1676ec8916923a913010c"
+      "git_blob": "4b10dfad0f9b051931ace0cd3d1b853aad638fc6"
     },
     {
       "path": "pages/home-aug-28-b.php",
@@ -2667,33 +2679,33 @@
     },
     {
       "path": "pages/home-aug-28-c.php",
-      "sha256": "bacb75f2b260ea9ba931b74b7a0c759392ab8c5dac7d14c1c3fd73ab3cf2aefa",
+      "sha256": "4b090476c60ba6980d6a3bdee42526d92889651fd0138271fdf49a86971defc1",
       "previous_sha256": "bacb75f2b260ea9ba931b74b7a0c759392ab8c5dac7d14c1c3fd73ab3cf2aefa",
-      "git_blob": "13d9151b7215010fdd695e4d6af33aefdd7cc1e4"
+      "git_blob": "8e71fc75b215afb9f53dbfdf156c406f80d2aebb"
     },
     {
       "path": "pages/home-aug-29.php",
-      "sha256": "1bbd24c7cce867f71851ffc913401d847290f68d14d050ea7cd2e0d357d192ef",
+      "sha256": "d29a8a98e9c519562718bacc16dc417b2c9493b51a711d02142d77b820c0490e",
       "previous_sha256": "1bbd24c7cce867f71851ffc913401d847290f68d14d050ea7cd2e0d357d192ef",
-      "git_blob": "6148fb9a7a4571fa3edcd9b4a770d3952a12fc5e"
+      "git_blob": "30b890c048a468314c12e9d52af4bcc29cc10519"
     },
     {
       "path": "pages/home-aug-30.php",
-      "sha256": "d741e6cebce37e4eafee219122039f5c64684c79e2991c33a6400bdd7a6bb486",
+      "sha256": "1aac9a19c08220a904017a0c402f0ac267984149b09972a042a6afdb9a08773f",
       "previous_sha256": "d741e6cebce37e4eafee219122039f5c64684c79e2991c33a6400bdd7a6bb486",
-      "git_blob": "ba8c08a961df3245399e66a09cd47dd363685553"
+      "git_blob": "c57254239cb8c925b279b756332fbe9a074ffe41"
     },
     {
       "path": "pages/home-aug-31-grandma.php",
-      "sha256": "fc9949c0c8f3c3ad8ae777f6fa93329c5a546b6e7a20fed11af2575d201a58b9",
+      "sha256": "b4dc9e83c72870416a030d32595570df23a466a881125926e2a0f1ef4ccf5624",
       "previous_sha256": "fc9949c0c8f3c3ad8ae777f6fa93329c5a546b6e7a20fed11af2575d201a58b9",
-      "git_blob": "4b3aa36329e397c587cf7fa5277afa50c594e9e4"
+      "git_blob": "7ac3abbe58492ff60d8d20cddf31424730cf0359"
     },
     {
       "path": "pages/home-aug-31.php",
-      "sha256": "826c8c493e6a0157027e00a63b81deda0a4ed07b1212a0bd412fb56748dbe5c8",
+      "sha256": "8cf4c37584e2ef773c5c46d531708ba05219acd4b36e07d63d50c61e133b42b0",
       "previous_sha256": "826c8c493e6a0157027e00a63b81deda0a4ed07b1212a0bd412fb56748dbe5c8",
-      "git_blob": "e5f27bf087dc7d1951b612fb582be587cae5f9ff"
+      "git_blob": "16b8949d8f9c7a93fdef7f9ae3f31d7e155e0197"
     },
     {
       "path": "pages/home-reference-news.php",
@@ -2733,9 +2745,9 @@
     },
     {
       "path": "pages/home-sep-1.php",
-      "sha256": "5c0d62dcb123318b3e358f8fc0cf3afd020e0d74cb38862fc1aa216da5a62b7e",
+      "sha256": "a54d2a4f7c694b3540d5329c0251d7ec1d9cd75e21aeedbab2eec1c02aee9245",
       "previous_sha256": "5c0d62dcb123318b3e358f8fc0cf3afd020e0d74cb38862fc1aa216da5a62b7e",
-      "git_blob": "e0cd908198b24c0bc56c808b479cb47cb79915c3"
+      "git_blob": "d54ac7137911ec1c3c90cc61567b7a13383a8782"
     },
     {
       "path": "pages/home-sep-2.php",
@@ -2745,9 +2757,9 @@
     },
     {
       "path": "pages/home.php",
-      "sha256": "09e61938ad42372b76733ca5ce07d4b1cb32b32d3b270d46ca411318f0c98fb1",
+      "sha256": "e3b48167dca1ca36e9523535ecf54c85839087f8680f02ad2fad3e74a0989731",
       "previous_sha256": "09e61938ad42372b76733ca5ce07d4b1cb32b32d3b270d46ca411318f0c98fb1",
-      "git_blob": "5db0667b19a1b7b620f83a2829ae9998156e3429"
+      "git_blob": "e617ca7e0314a4455843877d3225412813d14f60"
     },
     {
       "path": "pages/hope-for-pediatric-cancer.php",
@@ -2871,9 +2883,9 @@
     },
     {
       "path": "pages/regainvest-backup-for-blank.php",
-      "sha256": "ef8ccbae07b49607600f7a4638d912cc2d675abcb3330815227a3a64449ea4a7",
+      "sha256": "a604d226cc30da92fd806047a941dbacec893bf3ca342b985e7c7894cd950393",
       "previous_sha256": "ef8ccbae07b49607600f7a4638d912cc2d675abcb3330815227a3a64449ea4a7",
-      "git_blob": "a0b1172b3209db1264a280ef24bc6f4e4b50579a"
+      "git_blob": "3c484cf8ce4409ec85a962c7d953b537097c7bf1"
     },
     {
       "path": "pages/research-progress-childrens-cancer.php",
@@ -2985,9 +2997,9 @@
     },
     {
       "path": "pages/videos.php",
-      "sha256": "5b70229b8bf8187bff7db8927441cb588d02b9f749d12720f1dee9074126fed6",
+      "sha256": "2e3bb75abd96363ef31fefeb7819f2dac99fc811969e220bda7e2838f501f65d",
       "previous_sha256": "5b70229b8bf8187bff7db8927441cb588d02b9f749d12720f1dee9074126fed6",
-      "git_blob": "ab6842a673632417f1865a9b56ca2ee3a344f485"
+      "git_blob": "2a9516244f2cffda287021b94f986fd204979c1e"
     },
     {
       "path": "pages/videos/ceo-podcast/index.php",
