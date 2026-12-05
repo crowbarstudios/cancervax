@@ -23,8 +23,8 @@
                         <div class="mt-6 mb-12 lg:max-w-[500px]">
                             <h3 class="text-2xl leading-none font-semibold mb-4 text-center text-custom-teal-100">Short Explainer Video</h3>
                             <div class="banner-video-top m-0 position-relative">
-                                <a href="https://www.youtube.com/watch?v=PXBNJe3nHp0" class="relative">
-                                    <img src="https://i.ytimg.com/vi/PXBNJe3nHp0/maxresdefault.jpg" alt="hero" class="border-custom-teal-100 border-[12px] rounded-xl">
+                                <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="relative">
+                                    <img src="https://i.ytimg.com/vi/aKStMKI2ru8/maxresdefault.jpg" alt="hero" class="border-custom-teal-100 border-[12px] rounded-xl">
                                     <i class="far fa-play-circle text-6xl text-white shadow-md rounded-[50%] bg-transparent absolute top-1/2 left-1/2 -translate-x-2/4 -translate-y-2/4"></i>
                                 </a>
                             </div>

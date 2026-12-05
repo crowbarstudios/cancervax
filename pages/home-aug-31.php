@@ -256,7 +256,7 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
             </ul>
             <div class="home-aug-29-story-body-media">
                 <div class="home-aug-28-c-how-label text-center text-[24px] font-medium">See How We Do It</div>
-                <a href="https://www.youtube.com/watch?v=PXBNJe3nHp0" class="home-aug-28-c-short-video-card relative popup-youtube">
+                <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="home-aug-28-c-short-video-card relative popup-youtube">
                     <div class="relative rounded-[26px] bg-transparent p-[2px]">
                         <div class="rounded-[24px] bg-transparent p-3 sm:p-4">
                             <div class="relative flex aspect-[4/3] flex-col items-center justify-start overflow-hidden rounded-[18px] p-4" style="background-color: #F1F1F1;">
@@ -264,7 +264,7 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                                     <span class="pointer-events-none relative z-10 shrink-0 scale-[1.3] rounded-full bg-[#ff1f24] px-4 py-2 text-[11px] font-bold uppercase tracking-[0.12em] text-white shadow-[0_5px_14px_rgba(0,0,0,0.28)]">WATCH SHORT VIDEO</span>
                                 </div>
                                 <div class="flex min-h-0 w-full flex-1 items-center justify-center">
-                                    <img src="<?php echo $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="CancerVax short explainer video thumbnail" style="width: 88%; max-width: 100%; height: auto; border-radius: 18px;">
+                                    <img src="<?php echo $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="CancerVax short explainer video thumbnail" style="width: 88%; max-width: 100%; height: auto; border-radius: 18px;">
                                 </div>
                             </div>
                         </div>
@@ -340,9 +340,9 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                     <h2 class="text-custom-teal-100 text-xl sm:text-2xl text-center font-semibold mb-4 lg:hidden">See How We Do It</h2>
                     <div class="mb-9 border-[10px] sm:border-[12px] border-custom-teal-100 rounded-xl relative max-w-full lg:hidden">
                         <div>
-                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="thumbnail">
+                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="thumbnail">
                         </div>
-                        <a href="http://www.youtube.com/watch?v=PXBNJe3nHp0" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
+                        <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
                             <i class="far fa-play-circle"></i>
                             <span>Watch video</span>
                         </a>
@@ -390,9 +390,9 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                     <h2 class="text-custom-teal-100 text-2xl text-center font-semibold mb-4 hidden lg:block xl:hidden">See How We Do It</h2>
                     <div class="mb-9 border-[12px] border-custom-teal-100 rounded-xl relative max-w-[500px] hidden lg:block xl:hidden">
                         <div>
-                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="thumbnail">
+                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="thumbnail">
                         </div>
-                        <a href="http://www.youtube.com/watch?v=PXBNJe3nHp0" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
+                        <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
                             <i class="far fa-play-circle"></i>
                             <span>Watch video</span>
                         </a>

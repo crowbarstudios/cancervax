@@ -52,9 +52,9 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                 <h2 class="text-custom-teal-300 text-2xl text-center font-semibold mb-4 hidden xl:block">Short Explainer Video</h2>
                 <div class="mb-9 border-[12px] border-custom-teal-100 rounded-xl relative max-w-[500px] hidden xl:block">
                     <div>
-                        <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="thumbnail">
+                        <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="thumbnail">
                     </div>
-                    <a href="http://www.youtube.com/watch?v=PXBNJe3nHp0" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
+                    <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
                         <i class="far fa-play-circle"></i>
                         <span>Watch video</span>
                     </a>
@@ -87,9 +87,9 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                     <h2 class="text-custom-teal-100 text-xl sm:text-2xl text-center font-semibold mb-4 lg:hidden">Short Explainer Video</h2>
                     <div class="mb-9 border-[10px] sm:border-[12px] border-custom-teal-100 rounded-xl relative max-w-full lg:hidden">
                         <div>
-                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="thumbnail">
+                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="thumbnail">
                         </div>
-                        <a href="http://www.youtube.com/watch?v=PXBNJe3nHp0" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
+                        <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
                             <i class="far fa-play-circle"></i>
                             <span>Watch video</span>
                         </a>
@@ -137,9 +137,9 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                     <h2 class="text-custom-teal-100 text-2xl text-center font-semibold mb-4 hidden lg:block xl:hidden">Short Explainer Video</h2>
                     <div class="mb-9 border-[12px] border-custom-teal-100 rounded-xl relative max-w-[500px] hidden lg:block xl:hidden">
                         <div>
-                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail.jpg" alt="thumbnail">
+                            <img src="<?php echo  $full_url; ?>assets/images/home-video-thumbnail-2026.jpg" alt="thumbnail">
                         </div>
-                        <a href="http://www.youtube.com/watch?v=PXBNJe3nHp0" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
+                        <a href="https://www.youtube.com/watch?v=aKStMKI2ru8" class="theme-btn uppercase absolute left-1/2 bottom-[92px] transform -translate-x-1/2 py-1 px-3 bg-[#ff0000] border-[#ff0000] popup-youtube">
                             <i class="far fa-play-circle"></i>
                             <span>Watch video</span>
                         </a>
