@@ -1,6 +1,6 @@
 {
-  "stage_commit": "6fbb3057bb5ce2173353b2094ad0deb28ca0b828",
-  "main_commit": "0b1a6936dfe64fa26d0fd995719f145a69f1b99d",
+  "stage_commit": "613f92239a2376fb8229a592d15c04e3c7bf3cd5",
+  "main_commit": "03127d470d13711e3054b3f020c09fd0d0ca18dc",
   "files": [
     {
       "path": "assets/css/homepage-reference.css",
@@ -975,6 +975,12 @@
       "git_blob": "fde8860f1483cd7a4cdca35e8798d3ede3a36cec"
     },
     {
+      "path": "assets/images/home-video-thumbnail-2026.jpg",
+      "sha256": "78d87e57a63f65c692185620d0b8ada2adf97a3c318ab390cbaeec20c3f7756b",
+      "previous_sha256": null,
+      "git_blob": "d7a445595e8b1ce20ac47d5c3d928f2d4077286c"
+    },
+    {
       "path": "assets/images/home-video-thumbnail.jpg",
       "sha256": "1075ba0adb1a096bbb1b354bf414d9a2819a81dd2805308901be4c3f40266e89",
       "previous_sha256": "1075ba0adb1a096bbb1b354bf414d9a2819a81dd2805308901be4c3f40266e89",
@@ -1929,6 +1935,12 @@
       "git_blob": "7b733a54c5599a32b3bae69f24f091b18375c7dd"
     },
     {
+      "path": "assets/images/redesign/videos/aKStMKI2ru8.jpg",
+      "sha256": "78d87e57a63f65c692185620d0b8ada2adf97a3c318ab390cbaeec20c3f7756b",
+      "previous_sha256": null,
+      "git_blob": "d7a445595e8b1ce20ac47d5c3d928f2d4077286c"
+    },
+    {
       "path": "assets/images/redesign/videos/ceo-chats-bg.jpg",
       "sha256": "f6ab4a136556918d9f9cfea91632b3f0c111c46f5194d570811419d939d36d1f",
       "previous_sha256": null,
@@ -2584,9 +2596,9 @@
     },
     {
       "path": "pages/explainer.php",
-      "sha256": "6a44c0355c24278c05f23738a49deddf1b3ad2874149ff6eee91cfd48ed3a7a0",
+      "sha256": "485d427ba4f32dc03877a08d37efda25349d347a62152c7cffafc8c0fabb56c8",
       "previous_sha256": "6a44c0355c24278c05f23738a49deddf1b3ad2874149ff6eee91cfd48ed3a7a0",
-      "git_blob": "0600bdbc1360d84255e2e56c9a3ab4271311b658"
+      "git_blob": "c2f37fbe4ceb0252c235bb2c0fa9dfcc29cd70cf"
     },
     {
       "path": "pages/explosion-of-attention-as-ceo-explains-the-mission.php",
@@ -2710,9 +2722,9 @@
     },
     {
       "path": "pages/home-sep-1.php",
-      "sha256": "5c0d62dcb123318b3e358f8fc0cf3afd020e0d74cb38862fc1aa216da5a62b7e",
-      "previous_sha256": "f26c48de86e0d3bf3ed7fb348bddd1d293f842104ca35d9e2c0791c126ab2985",
-      "git_blob": "e0cd908198b24c0bc56c808b479cb47cb79915c3"
+      "sha256": "a54d2a4f7c694b3540d5329c0251d7ec1d9cd75e21aeedbab2eec1c02aee9245",
+      "previous_sha256": "5c0d62dcb123318b3e358f8fc0cf3afd020e0d74cb38862fc1aa216da5a62b7e",
+      "git_blob": "d54ac7137911ec1c3c90cc61567b7a13383a8782"
     },
     {
       "path": "pages/home-sep-2.php",
@@ -2962,9 +2974,9 @@
     },
     {
       "path": "pages/videos.php",
-      "sha256": "5b70229b8bf8187bff7db8927441cb588d02b9f749d12720f1dee9074126fed6",
-      "previous_sha256": "488448711e29c9b8c32aa30ff3865ae0a4adb76669889168e47b7928a5773ede",
-      "git_blob": "ab6842a673632417f1865a9b56ca2ee3a344f485"
+      "sha256": "2e3bb75abd96363ef31fefeb7819f2dac99fc811969e220bda7e2838f501f65d",
+      "previous_sha256": "5b70229b8bf8187bff7db8927441cb588d02b9f749d12720f1dee9074126fed6",
+      "git_blob": "2a9516244f2cffda287021b94f986fd204979c1e"
     },
     {
       "path": "pages/videos/ceo-podcast/index.php",
