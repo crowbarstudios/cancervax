@@ -8,9 +8,9 @@
       <div>
         <h2 id="explainer-title">Short explainer video</h2>
         <p>Get an introduction to CancerVax’s approach to cancer immunotherapy.</p>
-        <a class="theme-btn orange-btn video-cta" href="https://www.youtube.com/watch?v=PXBNJe3nHp0" data-video="PXBNJe3nHp0">Watch the explainer <span aria-hidden="true">→</span></a>
+        <a class="theme-btn orange-btn video-cta" href="https://www.youtube.com/watch?v=aKStMKI2ru8" data-video="aKStMKI2ru8">Watch the explainer <span aria-hidden="true">→</span></a>
       </div>
-      <a class="feature-thumbnail" href="https://www.youtube.com/watch?v=PXBNJe3nHp0" data-video="PXBNJe3nHp0" aria-label="Watch the short explainer video"><div class="video-thumb"><img src="/assets/images/redesign/videos/PXBNJe3nHp0.jpg" alt="" width="1280" height="720" fetchpriority="high"><span class="video-play" aria-hidden="true"></span></div></a>
+      <a class="feature-thumbnail" href="https://www.youtube.com/watch?v=aKStMKI2ru8" data-video="aKStMKI2ru8" aria-label="Watch the short explainer video"><div class="video-thumb"><img src="/assets/images/redesign/videos/aKStMKI2ru8.jpg" alt="" width="1280" height="720" fetchpriority="high"><span class="video-play" aria-hidden="true"></span></div></a>
     </div>
   </section>
 
