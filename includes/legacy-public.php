@@ -65,7 +65,7 @@ $cvPublicProtected = [
     '', 'team', 'technology', 'progress', 'progress2', 'market', 'news', 'news-archive',
     'videos', 'invest', 'contact', 'thank-you', 'single-news', 'single-news.php',
     'progress-sep-8', 'technology-sep-10', 'regainvest-backup-for-blank', 'lifescience-review',
-    'immunotherapy', 'immunotherapy-nov14z',
+    'pharma-tech-outlook', 'immunotherapy', 'immunotherapy-nov14z',
 ];
 $cvPublicIsSingleNews = strpos($cvPublicRoute, 'single-news.php') !== false && isset($_GET['id']);
 $cvPublicIsProtected = in_array($cvPublicFirst, $cvPublicProtected, true)

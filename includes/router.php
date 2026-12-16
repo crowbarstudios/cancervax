@@ -132,6 +132,11 @@ elseif ($page === 'videos' && isset($pathParts[1]) && in_array($pathParts[1], $v
     include __DIR__ . '/../pages/videos/' . $category . '/index.php';
 } 
 
+// Both award reprints share the same PDF viewer.
+elseif ($page === 'pharma-tech-outlook') {
+    include __DIR__ . '/../pages/lifescience-review.php';
+}
+
 // Serve static pages
 elseif (in_array($page, $validPages)) {
     include __DIR__ . '/../pages/' . $page . '.php';

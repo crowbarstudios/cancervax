@@ -8,7 +8,7 @@
 <script>
 pdfjsLib.GlobalWorkerOptions.workerSrc = 'https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';
 
-const pdfUrl = '<?php echo $full_url; ?>assets/lifescience-review.pdf';
+const pdfUrl = '<?php echo $full_url; ?>assets/<?= ($page ?? '') === 'pharma-tech-outlook' ? 'pharma-tech-outlook' : 'lifescience-review' ?>.pdf';
 const container = document.getElementById('pdf-container');
 
 pdfjsLib.getDocument(pdfUrl).promise.then(function(pdf) {
