@@ -1,6 +1,6 @@
 {
-  "stage_commit": "613f92239a2376fb8229a592d15c04e3c7bf3cd5",
-  "main_commit": "03127d470d13711e3054b3f020c09fd0d0ca18dc",
+  "stage_commit": "0bf582afceb38f9231b6ee803eccd3e32ace35de",
+  "main_commit": "778fad5c750708c2fe3b5c165e32e8884ff4be20",
   "files": [
     {
       "path": "assets/css/homepage-reference.css",
@@ -349,6 +349,12 @@
       "sha256": "195b071129365f36e50dbd172fc9c6169a84b754bf2ba82c21d5267ebfff9ff4",
       "previous_sha256": "195b071129365f36e50dbd172fc9c6169a84b754bf2ba82c21d5267ebfff9ff4",
       "git_blob": "be3816c812b83cca6d6a52b211f33edbf45c5f72"
+    },
+    {
+      "path": "assets/images/cancervax-pharma-tech-outlook-2026.webp",
+      "sha256": "d36a6aa1bb00c4da7226b97c4acc2f63d21c30e18866c51638aba4bc19467133",
+      "previous_sha256": null,
+      "git_blob": "3002e4a0591d4c844571f60a3ce5db641d5476e4"
     },
     {
       "path": "assets/images/cancervax-top-preclinical-biotech-2026-v2.png",
@@ -2385,6 +2391,12 @@
       "git_blob": "eceb0e84a237a8a18fe010e4f1600f5675c57a9e"
     },
     {
+      "path": "assets/pharma-tech-outlook.pdf",
+      "sha256": "b52834415badc4ff94e3ba24d059711c17aa788ad984910ee261744af90eed2d",
+      "previous_sha256": null,
+      "git_blob": "2e53078c9f17f9429e7eca5dfe2b99703ab1ed50"
+    },
+    {
       "path": "components/team-heads.php",
       "sha256": "d49e15f511820d8864692a19d0eb08a5876ff13d7d5903fd517ee99c7794b37b",
       "previous_sha256": "d49e15f511820d8864692a19d0eb08a5876ff13d7d5903fd517ee99c7794b37b",
@@ -2434,15 +2446,15 @@
     },
     {
       "path": "includes/legacy-public.php",
-      "sha256": "92775dabcd2875196112cd6919a3c1a3c08a3087173318c3d10abc07b3d14abc",
-      "previous_sha256": null,
-      "git_blob": "2f4ef88bc7579e6614ee406c99a38b70afd07287"
+      "sha256": "376bdcaee0053e115c8bd036a60c68d659c8f8eff8cb20f27c96ef48f1185fe3",
+      "previous_sha256": "92775dabcd2875196112cd6919a3c1a3c08a3087173318c3d10abc07b3d14abc",
+      "git_blob": "b491b2a1a0f3e942eaf54e3ac1ced1a9d630220f"
     },
     {
       "path": "includes/router.php",
-      "sha256": "c4707ad7e162e558c148c9ac753225b87e914e206954acf3f2f459b621458a10",
-      "previous_sha256": "921fa9f298e7e677eb471a21453f016a2c9aba38bd8ee19d15b60fbb764de5cc",
-      "git_blob": "4466f80fa34d4b36b4c86b54c1ad612ffb12bf16"
+      "sha256": "faf7be4ec0cfea2121ef1d76bb1a604be1673ed1da53e77fa686f9f80108a9ef",
+      "previous_sha256": "c4707ad7e162e558c148c9ac753225b87e914e206954acf3f2f459b621458a10",
+      "git_blob": "658895ab81d3c5b401d4f00564b5905d42f54262"
     },
     {
       "path": "includes/shared-footer.php",
@@ -2722,15 +2734,15 @@
     },
     {
       "path": "pages/home-sep-1.php",
-      "sha256": "a54d2a4f7c694b3540d5329c0251d7ec1d9cd75e21aeedbab2eec1c02aee9245",
-      "previous_sha256": "5c0d62dcb123318b3e358f8fc0cf3afd020e0d74cb38862fc1aa216da5a62b7e",
-      "git_blob": "d54ac7137911ec1c3c90cc61567b7a13383a8782"
+      "sha256": "3773e2a6132b0867795c768e9082176bfdd802bbe304fb71662272547376d454",
+      "previous_sha256": "a54d2a4f7c694b3540d5329c0251d7ec1d9cd75e21aeedbab2eec1c02aee9245",
+      "git_blob": "6c8582ef61b0141480b4c37c953204a5f731c7e2"
     },
     {
       "path": "pages/home-sep-2.php",
-      "sha256": "2e77ee0e7f297fc045041d0d6b99c0e8c8303ee1ad87a6e3885c17359657a660",
-      "previous_sha256": "d0c10068e2e6dd999a78f997f3aa200e046bcecaea832ec982953e6b8aa186e9",
-      "git_blob": "651f59be64938d8928b7561ecc4132437baf071f"
+      "sha256": "3d4ab15812ebb06ab00336d3c7c3e7998d39a9e6a443544b6a130e8ee023fbcf",
+      "previous_sha256": "2e77ee0e7f297fc045041d0d6b99c0e8c8303ee1ad87a6e3885c17359657a660",
+      "git_blob": "d76972d94df3cac5fad11e53ef393a50f3c09335"
     },
     {
       "path": "pages/home.php",
@@ -2764,9 +2776,9 @@
     },
     {
       "path": "pages/lifescience-review.php",
-      "sha256": "9126419e3276fd5c3dc06763af6c9c7c6bbbd5f1f722fc33d082e565c157662f",
+      "sha256": "5f6d1484cbfd2aad54f9b06741e0d141de0361a7025884d4662eab7964fc2e9a",
       "previous_sha256": "9126419e3276fd5c3dc06763af6c9c7c6bbbd5f1f722fc33d082e565c157662f",
-      "git_blob": "b68bb5bd56dd038bd7fd173e1153888c455c3e2b"
+      "git_blob": "bd6214d45b49b89b9f869fe6192e476665de92e4"
     },
     {
       "path": "pages/major-news-outlet-sounds-alaram.php",
