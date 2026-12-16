@@ -1,7 +1,9 @@
 <?php
 // September 2 clone of the September 1 homepage.
 ob_start();
+$showPharmaAward = true;
 require __DIR__ . '/home-sep-1.php';
+unset($showPharmaAward);
 $homeSep2Page = ob_get_clean();
 
 $breakingNewsHeadlineText = 'CancerVax Achieves Major<br>
@@ -277,15 +279,64 @@ $homeSep2Page = substr($homeSep2Page, 0, $newsStart) . ob_get_clean();
         filter: none !important;
     }
 
+    #cvax-home-reference .home-aug-28-c-card-grid > * > div > div > div {
+        aspect-ratio: 1;
+    }
+
+    @media (min-width: 768px) {
+        #cvax-home-reference .home-aug-28-c-card-grid {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+    }
+
+    @media (min-width: 1024px) {
+        #cvax-home-reference .home-aug-28-c-card-grid {
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 12px;
+        }
+        #cvax-home-reference .home-aug-28-c-card-grid > a > div > div {
+            padding: 2px;
+        }
+        #cvax-home-reference .home-aug-28-c-card-grid > * > div > div > div {
+            aspect-ratio: auto;
+            height: clamp(270px, 20vw, 320px);
+        }
+        #cvax-home-reference .home-aug-28-c-card-grid > a[href="/lifescience-review"] > div > div > div {
+            padding: 0;
+        }
+        #cvax-home-reference .home-aug-28-c-card-grid > a[href="/lifescience-review"] img {
+            max-width: 87.4%;
+            max-height: 87.4%;
+        }
+        #cvax-home-reference .home-aug-28-c-card-label-wrap {
+            padding-bottom: 12px;
+        }
+        #cvax-home-reference .home-aug-28-c-card-grid .home-aug-29-mobile-card-copy {
+            transform: none !important;
+        }
+    }
+
+    /* Scale the headline and its link with the card, not the viewport. */
+    #cvax-home-reference .home-aug-28-c-card-grid :has(> .home-aug-29-mobile-card-copy) {
+        container-type: inline-size;
+    }
+
     #cvax-home-reference .home-aug-28-c-card-grid .home-aug-29-mobile-card-copy {
-        font-size: clamp(1rem, 1.6vw, 1.4rem) !important;
-        line-height: 1.35 !important;
+        font-size: clamp(1.125rem, 7.3cqi, 1.25rem) !important;
+        line-height: 1.25 !important;
+        text-wrap: balance;
+    }
+
+    @media (max-width: 1023px) {
+        #cvax-home-reference .home-aug-28-c-card-grid .home-aug-29-mobile-card-copy {
+            font-size: clamp(1.375rem, 8cqi, 1.625rem) !important;
+        }
     }
 
     #cvax-home-reference .home-sep-2-read-more {
         display: block;
         margin-top: 0.75em;
-        font-size: 80% !important;
+        font-size: min(84%, 7cqi) !important;
         color: #ff1f24 !important;
     }
 

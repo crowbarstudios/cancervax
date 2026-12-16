@@ -617,8 +617,10 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
 <section class="h-auto relative overflow-hidden bg-white py-6 sm:py-[70px]">
     <div class="container !max-w-[1600px]">
         <div class="relative max-w-[1600px] mx-auto">
+            <?php if (empty($showPharmaAward)): ?>
             <div class="pointer-events-none absolute left-[12%] right-[12%] top-1/2 hidden h-px bg-gradient-to-r from-transparent via-custom-teal-400/50 to-transparent md:block" aria-hidden="true"></div>
             <div class="pointer-events-none absolute left-1/2 top-1/2 hidden h-3 w-3 -translate-x-1/2 -translate-y-1/2 rounded-full bg-custom-orange-100/60 ring-8 ring-white md:block" aria-hidden="true"></div>
+            <?php endif; ?>
 
             <div class="home-aug-28-c-card-grid relative grid grid-cols-1 md:grid-cols-3 gap-3 items-stretch">
                 <a href="/lifescience-review" class="relative">
@@ -663,6 +665,17 @@ $news = include __DIR__ . '/../data/news-data.php'; ?>
                         </div>
                     </div>
                 </a>
+                <?php if (!empty($showPharmaAward)): ?>
+                <a href="/pharma-tech-outlook" class="relative">
+                    <div class="relative rounded-[26px] bg-transparent p-[2px]">
+                        <div class="rounded-[24px] bg-white p-3 sm:p-4">
+                            <div class="relative aspect-[4/3] overflow-hidden rounded-[18px]" style="background-color: #f1f1f1;">
+                                <img src="<?php echo $full_url; ?>assets/images/cancervax-pharma-tech-outlook-2026.webp" class="absolute inset-0 w-full h-full object-contain" style="padding: 12px;" alt="Pharma Tech Outlook named CancerVax Top Cancer Immunotherapy Vaccine Development Company 2026">
+                            </div>
+                        </div>
+                    </div>
+                </a>
+                <?php endif; ?>
             </div>
         </div>
     </div>
