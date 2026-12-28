@@ -1,6 +1,6 @@
 {
-  "stage_commit": "0bf582afceb38f9231b6ee803eccd3e32ace35de",
-  "main_commit": "778fad5c750708c2fe3b5c165e32e8884ff4be20",
+  "stage_commit": "b8bc6da964244cbea70e765e06a5f10477221071",
+  "main_commit": "0bcab27ccac7efc6c55e6b554750792304e339d3",
   "files": [
     {
       "path": "assets/css/homepage-reference.css",
@@ -2422,9 +2422,9 @@
     },
     {
       "path": "data/news-data.php",
-      "sha256": "8fa58965becd0d1e88661415e52f7625c7d4a4c3b3bf6cabe0ced3762ec93f7c",
-      "previous_sha256": "8faa08d48e46669101ff206db42e73035b10fb4969a0a0acc1ccd3a2cc484d75",
-      "git_blob": "ec476ee3cc3dcf5a12b0b12c4e5cf87a2c850e96"
+      "sha256": "4d7b5ece83828847e2be06613ba980e0e5fdb7d4bda89bcaa10501fa1183310b",
+      "previous_sha256": "8fa58965becd0d1e88661415e52f7625c7d4a4c3b3bf6cabe0ced3762ec93f7c",
+      "git_blob": "d16ae8ae2fe4483ad5035c2e20924c1962b641ad"
     },
     {
       "path": "data/podcast-data.php",
