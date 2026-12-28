@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "approved_commit": "eceaf8d9bc15aa8e51e2147653185fa7c7e4a3f8",
-  "previous_approved_commit": "8408ec7f973e5dc60e480f676a9f1e5509c4b231",
+  "approved_commit": "d033aea71280b89182f5e49464668f2e8e6bde44",
+  "previous_approved_commit": "eceaf8d9bc15aa8e51e2147653185fa7c7e4a3f8",
   "repository": "/home/up51j258kry3/cancervax-staging-deploy",
   "target": "/home/up51j258kry3/staging.cancervax.com",
   "file_count": 511,
@@ -2438,9 +2438,9 @@
     },
     {
       "path": "data/news-data.php",
-      "sha256": "8fa58965becd0d1e88661415e52f7625c7d4a4c3b3bf6cabe0ced3762ec93f7c",
+      "sha256": "4d7b5ece83828847e2be06613ba980e0e5fdb7d4bda89bcaa10501fa1183310b",
       "previous_sha256": "8fa58965becd0d1e88661415e52f7625c7d4a4c3b3bf6cabe0ced3762ec93f7c",
-      "git_blob": "ec476ee3cc3dcf5a12b0b12c4e5cf87a2c850e96"
+      "git_blob": "d16ae8ae2fe4483ad5035c2e20924c1962b641ad"
     },
     {
       "path": "data/podcast-data.php",
